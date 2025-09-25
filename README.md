@@ -1,0 +1,3 @@
+# monitoreotquerys
+
+Proyecto monitoreotquerys.
